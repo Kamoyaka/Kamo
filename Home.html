@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kamo-yaka.com</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.cdnfonts.com/css/ntr" rel="stylesheet">
+    
+    <!-- AOS Animation Library (Added) -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Sticky Navbar -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+   
+                Kamo-yaka.com
+            </a>
+            
+            <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="http://localhost:8080/About/Aboutus.html" class="nav-link">About us</a></li>
+                
+                <li class="nav-item"><a href="http://localhost:8080/Project/projects.html" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="#testimonials" class="nav-link">The blog</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link nav-cta">Get Quote</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Fullscreen Background Video -->
+    <div class="video-background">
+        <video autoplay muted loop id="bgVideo">
+            <source src="g.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="video-overlay"></div>
+    </div>
+
+    <!-- Main Content with Parallax Sections -->
+    <main>
+        <section id="home" class="fullscreen-section">
+            <div class="section-content">
+                <h1 class="hero-title" data-aos="fade-down">Your partner in Front-end development.</h1>
+                <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="200">
+                    Your ideas + my code =<span class="typed-text"> Impactful online presence.</span>
+                </p>
+                <div class="button-group">
+                    <a href="http://localhost:8080/About/Aboutus.html" class="cta-button" data-aos="zoom-in" data-aos-delay="400">About us</a>
+                    <a href="http://localhost:8080/Project/projects.html" class="cta-button cta-secondary" data-aos="zoom-in" data-aos-delay="500">Projects</a>
+                </div>
+            </div>
+        </section>
+        
+        <section id="about" class="content-section" data-aos="fade-up">
+            <div class="section-content">
+                <h2 data-aos="fade-down">Why Choose Me?</h2>
+                <p data-aos="fade-up" data-aos-delay="100">With 3+ years of experience in front-end development, Excellent with English communication, proactive team participation, taking full responsibility for tasks given ensuring deadlines are met, provided with the necessary resources.</p>
+                
+                <div class="stats-container">
+                    <div class="stat-item" data-aos="fade-up" data-aos-delay="100">
+                        <span class="stat-number" id="projects-completed">10</span>
+                        <span class="stat-label">Projects Completed</span>
+                    </div>
+                    <div class="stat-item" data-aos="fade-up" data-aos-delay="200">
+                        <span class="stat-number" id="happy-clients">2</span>
+                        <span class="stat-label">Current Clients</span>
+                    </div>
+                    <div class="stat-item" data-aos="fade-up" data-aos-delay="300">
+                        <span class="stat-number" id="years-experience">3</span>
+                        <span class="stat-label">Years Experience</span>
+                    </div>
+                </div>
+                
+                <div class="skills-container">
+                    <div class="skill-card" data-aos="fade-up" data-aos-delay="100">
+                        <i class="fab fa-react skill-icon"></i>
+                        <h3>React Development</h3>
+                        <p>Interactive UIs with modern React</p>
+                    </div>
+                    <div class="skill-card" data-aos="fade-up" data-aos-delay="200">
+                        <i class="fab fa-js skill-icon"></i>
+                        <h3>JavaScript</h3>
+                        <p>Dynamic functionality and interactions</p>
+                    </div>
+                    <div class="skill-card" data-aos="fade-up" data-aos-delay="300">
+                        <i class="fas fa-mobile-alt skill-icon"></i>
+                        <h3>Responsive Design</h3>
+                        <p>Perfect on all devices</p>
+                    </div>
+                    <div class="skill-card" data-aos="fade-up" data-aos-delay="400">
+                        <i class="fas fa-bolt skill-icon"></i>
+                        <h3>Performance</h3>
+                        <p>Fast loading & smooth experience</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="skills-services" class="content-section" data-aos="fade-up">
+            <div class="section-content">
+                <h2 data-aos="fade-down">Skills and Services</h2>
+                <ol>
+                    <li data-aos="fade-right" data-aos-delay="100">Design and develop responsive, user-friendly websites.</li>
+                    <li data-aos="fade-right" data-aos-delay="150">Convert ideas, concepts, and requirements into functional website layouts.</li>
+                    <li data-aos="fade-right" data-aos-delay="200">Work on front-end development with API integration.</li>
+                    <li data-aos="fade-right" data-aos-delay="250">Maintain and update existing websites as per requirements.</li>
+                    <li data-aos="fade-right" data-aos-delay="300">Optimize websites for performance, speed, and SEO.</li>
+                    <li data-aos="fade-right" data-aos-delay="350">Ensure cross-browser compatibility and mobile responsiveness.</li>
+                    <li data-aos="fade-right" data-aos-delay="400">Strong knowledge of HTML5, CSS3, JavaScript, and jQuery.</li>
+                    <li data-aos="fade-right" data-aos-delay="450">Knowledge of UI/UX principles and responsive design.</li>
+                    <li data-aos="fade-right" data-aos-delay="500">Familiarity with frameworks like Bootstrap or Tailwind CSS.</li>
+                    <li data-aos="fade-right" data-aos-delay="550">Edit,debugging updating web-sites and web-apps.</li>
+                    <li data-aos="fade-right" data-aos-delay="600">I have minimum 1–3 years of experience in web design and development.</li>
+                </ol>
+            </div>
+        </section>
+        
+        <section id="projects" class="content-section" data-aos="fade-up">
+            <div class="section-content">
+                <h2 data-aos="fade-down">Featured Projects</h2>
+                <p data-aos="fade-up">Check out some of my recent work that delivered exceptional results for clients</p>
+                
+                <div class="projects-grid">
+                    <div class="project-card" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="project-image"><i class="fas fa-shopping-cart"></i></div>
+                        <h3 class="project-title">E-Commerce Platform</h3>
+                        <p class="project-description">A fully responsive online store with React, featuring product filtering, cart functionality, and secure checkout.</p>
+                        <a href="#" class="project-link">View Project <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="project-card" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="project-image"><i class="fas fa-chart-line"></i></div>
+                        <h3 class="project-title">Business Dashboard</h3>
+                        <p class="project-description">Interactive data visualization dashboard with real-time analytics and customizable widgets.</p>
+                        <a href="#" class="project-link">View Project <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="project-card" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="project-image"><i class="fas fa-mobile-alt"></i></div>
+                        <h3 class="project-title">Travel App UI</h3>
+                        <p class="project-description">Mobile-first travel application with intuitive navigation, booking system, and location services.</p>
+                        <a href="#" class="project-link">View Project <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="testimonials" class="content-section" data-aos="fade-up">
+            <div class="section-content">
+                <h2 data-aos="fade-down">The blog</h2>
+                <p data-aos="fade-up">Don't just take my word for it - hear what my clients have to say</p>
+                
+                <div class="testimonials-container">
+                    <div class="testimonial-card" data-aos="flip-left" data-aos-delay="100">
+                        <p class="testimonial-text">"Working with Kamoyaka was a game-changer for our business. Our website conversion rate increased by 40% after the redesign!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">JS</div>
+                            <div><h4>John Smith</h4><p>CEO, TechSolutions Inc.</p></div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card" data-aos="flip-left" data-aos-delay="200">
+                        <p class="testimonial-text">"The attention to detail and technical expertise delivered exactly what we needed. The project was completed ahead of schedule!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">SD</div>
+                            <div><h4>Sarah Johnson</h4><p>Marketing Director, BrandWorks</p></div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card" data-aos="flip-left" data-aos-delay="300">
+                        <p class="testimonial-text">"I'm impressed with the responsive design and performance optimization. Our mobile traffic has doubled since launch."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">MR</div>
+                            <div><h4>Michael Roberts</h4><p>Founder, StartupXYZ</p></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="section-content">
+            <h3>Kamo-yaka.com</h3>
+            <p>Creating digital experiences that drive results</p>
+            <div class="social-links">
+                <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-dribbble"></i></a>
+            </div>
+            <p class="copyright">©2025 KAMO-YAKA.COM. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    
+    <!-- AOS Initialization (Added) -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        duration: 900,
+        easing: 'ease-out-cubic',
+        once: true,
+        offset: 80
+      });
+    </script>
+</body>
+</html>
